@@ -24,19 +24,20 @@ button{font:9px 'Press Start 2P',monospace;color:#fff;background:linear-gradient
 #videoMessage{width:100%;max-height:65vh;background:#000;border:3px solid var(--pink);box-shadow:0 0 18px #ff438f;margin-top:12px}#videoMessage[hidden]{display:none}
 .peanut{position:fixed;top:-50px;z-index:40;font-size:26px;animation:fall linear forwards;pointer-events:none;filter:drop-shadow(0 0 5px #ffd76a)}@keyframes fall{to{transform:translateY(112vh) rotate(900deg)}}.flash{position:fixed;inset:0;background:#fff;z-index:50;pointer-events:none;animation:flash .55s steps(2) forwards}@keyframes flash{0%{opacity:.95}100%{opacity:0}}.footer{font-size:7px;color:#658bbd;line-height:2;margin-top:22px}
 @media(max-width:420px){.wrap{padding-left:10px;padding-right:10px}.hudbox{padding:8px 2px}.panel{padding:12px 9px}.tiny{font-size:7px}}
-.birthday {
-  font-size: clamp(22px, 6vw, 38px);
-  line-height: 1.5;
-  text-align: center;
+.victory .birthday {
+  font-size: clamp(22px, 6vw, 38px) !important;
+  line-height: 1.5 !important;
+  text-align: center !important;
+  width: 100%;
   max-width: 100%;
-  margin: 20px auto;
+  margin: 20px auto !important;
   padding: 0 8px;
-  color: #ffe84a;
-  font-family: 'Press Start 2P', monospace;
+  color: #ffe84a !important;
+  font-family: 'Press Start 2P', monospace !important;
   text-shadow:
     4px 4px 0 #d42b91,
-    6px 6px 0 #76245e;
-  animation: birthdayFlash 1s infinite alternate;
+    6px 6px 0 #76245e !important;
+  animation: birthdayFlash 1s infinite alternate !important;
 }
 
 @keyframes birthdayFlash {
@@ -50,8 +51,7 @@ button{font:9px 'Press Start 2P',monospace;color:#fff;background:linear-gradient
     transform: scale(1.04);
     text-shadow:
       4px 4px 0 #ff42b0,
-      6px 6px 0 #76245e,
-      0 0 12px rgba(255, 232, 74, 0.35);
+      6px 6px 0 #76245e;
   }
 }
 </style>
